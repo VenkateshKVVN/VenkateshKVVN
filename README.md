@@ -30,6 +30,7 @@ My part of an eight-person M.Sc. project on autonomous rover navigation. I built
 
 - Wired and bench-tested the upper deck: time-of-flight sensor, camera, emergency stop and main switch.
 - Wrote a Python state machine for person tracking, traffic-sign maneuvers and obstacle avoidance. It was tested against a simulated Pico firmware first, then deployed on the robot.
+- Built the robot's A\* path planning.
 - Implemented 2D EKF-SLAM with outlier rejection, and a live browser dashboard for telemetry and remote control.
 
 ### Building height and acceleration measurement
