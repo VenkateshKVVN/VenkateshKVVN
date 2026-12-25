@@ -12,7 +12,7 @@ I'm looking for a **working student (Werkstudent) job, internship or Master's th
 
 ### [Webots rover simulation and mapping](https://github.com/VenkateshKVVN/webots-rover-mapping)
 
-*Python, Webots, MQTT, LiDAR · Oct 2025 – Mar 2026*
+*Python, Webots, MQTT, LiDAR, Docker, GitHub Actions · Oct 2025 – Mar 2026*
 
 [![Simulated lab next to the map the rover builds of it](https://raw.githubusercontent.com/VenkateshKVVN/webots-rover-mapping/main/docs/images/mapping-demo.gif)](https://github.com/VenkateshKVVN/webots-rover-mapping)
 
@@ -21,6 +21,17 @@ My part of an eight-person M.Sc. project on autonomous rover navigation. I built
 - Simulated an indoor lab and a rover with front and rear 2D LiDARs in Webots.
 - Built a mapping module that turns LiDAR scans and the simulator's pose into an occupancy grid at 15.6 frames per second.
 - Measured the finished map against the simulated walls: 4.6 cm median error with 10 cm grid cells.
+- Mapped 1,963 frames with none dropped and found 100% of the visible walls. A containerized CI test repeats this drive in headless Webots on every push and fails if the map gets worse.
+
+## Experience
+
+### ideaForge — Embedded Electronics Intern
+
+*Embedded C/C++, ARM Cortex-M / STM32, UART, SPI, I2C, CAN · May – Oct 2024 · India*
+
+- Wrote and debugged Embedded C/C++ drivers on ARM Cortex-M / STM32-class microcontrollers.
+- Integrated and troubleshot sensor and board-to-board links over UART, SPI, I2C and CAN.
+- Bench-tested hardware with oscilloscopes, logic analyzers, multimeters and programmable power supplies to verify I2C pull-up and CAN termination resistors, and to isolate EMI and brownout faults caused by high-current motor/ESC switching.
 
 ## More projects
 
@@ -86,6 +97,7 @@ My part of an eight-person M.Sc. project on autonomous rover navigation. I built
 | **Robotics and control** | SLAM, occupancy grids, sensor fusion, A\* path planning, AprilTag vision, pure pursuit, state-space and discrete control, state machines, kinematics |
 | **Safety and testing** | FHA, FMEA, FMES, fault-tree analysis, design assurance levels, SIL and HIL validation, integration testing |
 | **Engineering tools** | Vivado, Vitis, Simulink, Stateflow, Webots, LTspice, HOMER |
+| **Software tools** | Git, GitHub Actions (CI), Docker, Linux, pytest |
 | **Energy systems** | Microgrid design, techno-economic analysis, electrical safety |
 | **AI and data** | Generative AI, large language models, data analysis |
 
@@ -97,15 +109,7 @@ My part of an eight-person M.Sc. project on autonomous rover navigation. I built
 
 ## Certificates
 
-All issued in March 2024.
-
-- Career Essentials in Generative AI (Microsoft and LinkedIn)
-- Introduction to Artificial Intelligence (LinkedIn)
-- What Is Generative AI? (LinkedIn)
-- Ethics in the Age of Generative AI (LinkedIn)
-- Generative AI: The Evolution of Thoughtful Online Search (LinkedIn)
-- Learning Microsoft 365 Copilot (LinkedIn)
-- Streamlining Your Work with Microsoft Copilot (LinkedIn)
+Career Essentials in Generative AI — Microsoft & LinkedIn (Mar 2024)
 
 ## Languages
 
