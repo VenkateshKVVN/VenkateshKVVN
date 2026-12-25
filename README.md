@@ -82,7 +82,7 @@ My part of an eight-person M.Sc. project on autonomous rover navigation. I built
 | **Embedded hardware** | Zynq-7000 (ARM Cortex-A9), Raspberry Pi, Raspberry Pi Pico, ATmega32, Arduino |
 | **Sensors and lab work** | LiDAR, IMU, time-of-flight, accelerometers, encoders, calibration, signal conditioning, oscilloscope, hardware bring-up |
 | **Communication** | UART, SPI, I2C, CAN, MQTT, overlay networks |
-| **Robotics and control** | SLAM, occupancy grids, sensor fusion, AprilTag vision, pure pursuit, state-space and discrete control, state machines, kinematics |
+| **Robotics and control** | SLAM, occupancy grids, sensor fusion, A\* path planning, AprilTag vision, pure pursuit, state-space and discrete control, state machines, kinematics |
 | **Safety and testing** | FHA, FMEA, FMES, fault-tree analysis, design assurance levels, SIL and HIL validation, integration testing |
 | **Engineering tools** | Vivado, Vitis, Simulink, Stateflow, Webots, LTspice, HOMER |
 | **Energy systems** | Microgrid design, techno-economic analysis, electrical safety |
